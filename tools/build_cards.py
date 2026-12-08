@@ -221,14 +221,14 @@ CARDS = {
              "server. Every recommendation comes with sources and a verifiable budget.",
         tag_list=["Python", "MCP", "Agent Skills", "multi-agent", "local-first"], art=art_agents),
     "card-detours": dict(
-        label_fr='APPLI WEB · EN LIGNE',
+        label_fr='APPLI WEB · OPEN SOURCE',
         title_fr='Détours',
-        desc_fr="Une appli de carnet de voyage née d'un voyage en Chine prévu en 2027 : planning jour par jour, cartes, réservations, budget CNY/EUR et phrases en chinois à copier. Elle marche hors-ligne sans compte, et une bêta Supabase ajoute Google, la synchro et les carnets partagés.",
-        num="02", label="WEB APP · LIVE", title="Détours",
-        desc="A travel notebook app born from a 2027 trip across China: day plans, maps, bookings, "
-             "a CNY/EUR budget and Chinese phrases to copy. It works offline with no account, and a "
-             "Supabase beta adds Google sign-in, sync and shared notebooks.",
-        tag_list=["React", "TypeScript", "Vite", "Leaflet", "Supabase", "PWA"], art=art_route),
+        desc_fr="Un carnet de voyage libre qui marche hors-ligne, né d'un voyage en Chine prévu en 2027 : planning jour par jour, carte, envies, transports, budget et documents, en 4 langues. Les carnets restent dans le navigateur ; un projet Supabase à soi ajoute la synchro.",
+        num="02", label="WEB APP · OPEN SOURCE", title="Détours",
+        desc="A free, open-source travel notebook that works offline, born from a 2027 trip across "
+             "China: day plans, map, wishlist, transport, budget and documents, in 4 languages. "
+             "Notebooks stay in your browser; your own Supabase project adds sync.",
+        tag_list=["React", "TypeScript", "Vite", "Leaflet", "PWA", "AGPL-3.0"], art=art_route),
     "card-speech": dict(
         label_fr='MACHINE LEARNING · SHANGHAI UNIVERSITY × UTBM',
         title_fr='Speech under noise',

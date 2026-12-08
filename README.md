@@ -12,8 +12,8 @@
 
 <a href="https://github.com/Gustor1/ultimate-travel-agent"><img alt="Ultimate Travel Agent: open-source multi-agent toolkit for planning verifiable trips." src="./assets/card-travel-agent.svg" width="100%"></a>
 
-<a href="https://app-vacances-27.vercel.app"><img alt="Détours: offline-first travel notebook app born from a 2027 trip across China." src="./assets/card-detours.svg" width="100%"></a>
-<p align="right"><sub><a href="https://app-vacances-27.vercel.app">Open the live app ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Gustor1/app-vacances-27">Code</a></sub></p>
+<a href="https://github.com/Gustor1/app-vacances-27"><img alt="Détours: open-source, offline-first travel notebook born from a 2027 trip across China." src="./assets/card-detours.svg" width="100%"></a>
+<p align="right"><sub><a href="https://github.com/Gustor1/app-vacances-27">See the code ↗</a></sub></p>
 
 <a href="https://github.com/Gustor1/projet-ml-s3"><img alt="Speech under noise: Wiener filtering raises Whisper's error rate by 8 to 11 percent in real noise; parallel routing and multimodal fusion." src="./assets/card-speech.svg" width="100%"></a>
 
